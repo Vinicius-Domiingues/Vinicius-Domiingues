@@ -2,7 +2,7 @@
 
 **Engenharia de Computação · Desenvolvimento Full Stack · Inteligência Artificial & Pesquisa Aplicada**
 
-Transformo problemas reais em aplicações completas — conectando interfaces, APIs, bancos de dados e modelos de aprendizado de máquina. Atualmente, aplico tecnologia à gestão e análise de dados da produção cafeeira na Região Vulcânica de Poços de Caldas. ☕
+Transformo problemas reais em aplicações completas conectando interfaces, APIs, bancos de dados e modelos de aprendizado de máquina. Atualmente, aplico tecnologia à gestão e análise de dados da produção cafeeira na Região Vulcânica de Poços de Caldas. ☕
 
 <p>
   <a href="https://www.linkedin.com/in/vinicius-domingues-7729852b8">
