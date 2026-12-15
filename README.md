@@ -1,78 +1,82 @@
 # 👋 Olá! Eu sou o Vinicius Domingues
 
-**Estudante de Engenharia de Computação · Desenvolvimento Full Stack · Pesquisa aplicada**
+**Engenharia de Computação · Desenvolvimento Full Stack · Inteligência Artificial & Pesquisa Aplicada**
 
-Transformo problemas do dia a dia em aplicações web, conectando interfaces, APIs e dados. Atualmente, meu trabalho envolve tecnologia aplicada à gestão e à análise da produção cafeeira. ☕
+Transformo problemas reais em aplicações completas — conectando interfaces, APIs, bancos de dados e modelos de aprendizado de máquina. Atualmente, aplico tecnologia à gestão e análise de dados da produção cafeeira na Região Vulcânica de Poços de Caldas. ☕
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vinicius-domingues-7729852b8)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viniciusdominguesn28@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/vinicius-domingues-7729852b8">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:viniciusdominguesn28@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+</p>
+
+---
 
 ## 🚀 Sobre mim
 
-- 🎓 Graduando em **Engenharia de Computação no IFSULDEMINAS**, com formação iniciada em 2022.
-- 💻 Desenvolvedor Full Stack e **bolsista de iniciação científica**, atuando em um sistema de gestão e análise da produção cafeeira.
-- 🌱 Diretor da **Turing Consultoria e Desenvolvimento**, empresa júnior que conecta a formação acadêmica à prática profissional.
-- 🔬 Experiência em extensão pelo programa **Mais Ciência na Escola**, com educação científica, laboratórios maker, robótica e impressão 3D.
-- 📍 Poços de Caldas, Minas Gerais — Brasil.
+- 🎓 Graduando em **Engenharia de Computação** no **IFSULDEMINAS** (desde 2022) · 📍 Poços de Caldas, MG.
+- 💻 **Desenvolvedor Full Stack** e **bolsista de iniciação científica**, atuando da modelagem de banco e regras de negócio até dashboards interativos.
+- 🤖 Entusiasta de **Inteligência Artificial e Ciência de Dados**, desenvolvendo pipelines de Machine Learning (Python/Scikit-learn) e algoritmos de busca heurística.
+- 🌱 Diretor na **Turing Consultoria e Desenvolvimento** (empresa júnior) e ex-extensionista do programa **Mais Ciência na Escola**.
 
-Tenho interesse em desenvolvimento web, modelagem de dados e visualizações que ajudem as pessoas a entender informações e tomar decisões. Nos meus projetos, trabalho desde a estrutura do banco e as regras de negócio até a interface utilizada pelo usuário.
+---
 
 ## 🛠️ Tecnologias que utilizo
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,mysql,html,css,tailwind,git,github&perline=10" alt="JavaScript, TypeScript, Node.js, Express, MySQL, HTML, CSS, Tailwind CSS, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,sklearn,java,androidstudio,mysql,sqlite,html,css,tailwind,git,github&perline=8" alt="TypeScript, JavaScript, Node.js, Express, Python, Scikit-learn, Java, Android Studio, MySQL, SQLite, HTML, CSS, Tailwind CSS, Git e GitHub" />
 </p>
 
 | Área | Tecnologias e práticas |
-| --- | --- |
-| Backend | Node.js, TypeScript, Express e APIs REST |
-| Frontend | HTML, CSS, JavaScript e Tailwind CSS |
-| Banco de dados | MySQL e modelagem relacional |
-| Visualização de dados | Chart.js e Leaflet.js |
-| Autenticação e acesso | JWT, bcrypt e permissões por perfil |
-| Versionamento | Git e GitHub |
+| :--- | :--- |
+| **Backend & APIs** | Node.js, TypeScript, Express, APIs REST, JWT e bcrypt |
+| **Frontend & Visualização** | HTML5, CSS3, JavaScript, Tailwind CSS, Chart.js e Leaflet.js |
+| **IA & Ciência de Dados** | Python, Scikit-learn, Pandas, NumPy, SMOTE, PCA e algoritmos de busca (Minimax / Alfa-Beta) |
+| **Mobile & Desktop** | Java, Android SDK, SQLite, Back4App (Parse SDK) e Java Swing |
+| **Banco de Dados & Ferramentas** | MySQL, SQLite, modelagem relacional, Git e GitHub |
 
-## 🔬 Iniciação científica em destaque
+---
+
+## 📂 Projetos em Destaque
+
+| Projeto | Descrição | Stack |
+| :--- | :--- | :--- |
+| **[Port — Gestão de Café](https://github.com/Vinicius-Domiingues/port-portfolio)** | Plataforma Full Stack demonstrativa para gestão de produtores, amostras, concursos e selos de cafés especiais. | `Node.js` `TypeScript` `Express` `MySQL` |
+| **[Previsão de Falhas Climáticas](https://github.com/Vinicius-Domiingues/previsao-falhas-modelos-climaticos)** | Pipeline de Machine Learning (SMOTE, PCA e GridSearchCV) para prever *crashes* em simulações climáticas (POP2 / CCSM4). | `Python` `Scikit-learn` `Pandas` `SMOTE` |
+| **[Damas 6×6 com IA](https://github.com/Vinicius-Domiingues/damas-ia-minimax)** | Jogo de Damas desktop com oponente de IA usando Minimax com Poda Alfa-Beta, *playout* aleatório e 3 níveis de dificuldade. | `Java` `Swing` `Minimax` `Alfa-Beta` |
+| **[YouTrust Shield](https://github.com/Vinicius-Domiingues/youtrust-shield)** | Protótipo interativo de auditoria preditiva de integridade logística e risco de saques com diagnóstico explicável de IA. | `HTML5` `Tailwind CSS` `JavaScript` |
+| **[Zeladoria Poços](https://github.com/Vinicius-Domiingues/zeladoria-pocos-mobile)** | Aplicativo Android nativo para registro e acompanhamento de chamados urbanos com fotos, busca em tempo real e sincronização em nuvem. | `Java` `Android` `SQLite` `Back4App` |
+
+---
+
+## 🔬 Iniciação Científica em Destaque
 
 ### ☕ Sistema Inteligente de Gestão e Análise da Produção Cafeeira
+**Bolsista de Iniciação Científica e Desenvolvedor Full Stack** · *Associação dos Produtores de Café da Região Vulcânica (abril de 2026 — atual)*
 
-**Bolsista de iniciação científica e desenvolvedor Full Stack**  
-**Associação dos Produtores de Café da Região Vulcânica · abril de 2026 — atual**
+Pesquisa aplicada voltada à centralização de dados produtivos e qualitativos de cafés especiais da Região Vulcânica de Poços de Caldas, apoiando a tomada de decisão dos produtores por meio de dados e visualizações.
 
-Atuo em uma pesquisa aplicada ao desenvolvimento de um sistema para centralizar informações produtivas e qualitativas de cafés especiais da Região Vulcânica de Poços de Caldas. O projeto busca apoiar a gestão da produção cafeeira e a análise de dados, aproximando a pesquisa acadêmica das necessidades dos produtores.
+- 🔗 Construção de **APIs REST** com Node.js, TypeScript e Express.
+- 🗃️ Modelagem, estruturação e manutenção de banco de dados relacional em **MySQL**.
+- 💻 Desenvolvimento de interfaces web responsivas com **HTML, CSS, JavaScript e Tailwind CSS**.
+- 📊 Criação de dashboards estatísticos (**Chart.js**) e mapas interativos (**Leaflet.js**).
 
-**Minha atuação no projeto:**
+---
 
-- 🔗 Desenvolvimento de APIs REST com Node.js e Express para organizar e disponibilizar as informações do sistema.
-- 🗃️ Modelagem, estruturação e manutenção de banco de dados relacional com MySQL.
-- 💻 Criação de interfaces web responsivas com HTML, CSS, JavaScript e Tailwind CSS.
-- 📊 Desenvolvimento de dashboards e visualizações estatísticas com Chart.js.
-- 🗺️ Visualização de informações geográficas com Leaflet.js.
+## 🌱 Liderança e Extensão
 
-Essa experiência conecta minha formação em Engenharia de Computação à pesquisa científica e ao desenvolvimento de soluções para desafios reais da cafeicultura regional.
-
-## 🌱 Outras experiências
-
-### Turing Consultoria e Desenvolvimento
-**Diretor · atual**
-
-Integro a diretoria da empresa júnior, ampliando minha experiência com trabalho em equipe, gestão e empreendedorismo.
-
-### Mais Ciência na Escola
-**Extensionista no IFSULDEMINAS · março de 2025 — março de 2026**
-
-Atuei em ações de letramento digital e educação científica, com apoio a laboratórios maker, uso de impressoras 3D e kits de robótica e atividades práticas com abordagem STEAM.
-
-## 📚 Minha trajetória
-
-Minha formação em Engenharia de Computação começou em 2022 no IFSULDEMINAS. Ao longo desse caminho, venho aproximando os estudos da prática por meio de extensão, pesquisa aplicada e desenvolvimento de software.
-
-A experiência com educação científica ampliou meu contato com o uso da tecnologia no aprendizado. Hoje, o trabalho com gestão cafeeira me permite aplicar conhecimentos de desenvolvimento web e dados a necessidades reais, contribuindo com a pesquisa aplicada à cafeicultura regional.
+- **Turing Consultoria e Desenvolvimento** — *Diretor (atual)*  
+  Atuação na diretoria da empresa júnior, conectando a formação acadêmica a projetos reais com foco em gestão, trabalho em equipe e empreendedorismo.
+- **Mais Ciência na Escola (IFSULDEMINAS)** — *Extensionista (março de 2025 — março de 2026)*  
+  Ações de letramento digital e educação científica em laboratórios *maker*, utilizando robótica, impressão 3D e metodologias STEAM.
 
 ---
 
 <p align="center">
-  <b>Vamos conversar sobre desenvolvimento, pesquisa e tecnologia?</b><br />
+  <b>Vamos conversar sobre desenvolvimento, inteligência artificial e pesquisa aplicada?</b><br />
   <a href="https://www.linkedin.com/in/vinicius-domingues-7729852b8">LinkedIn</a> ·
   <a href="mailto:viniciusdominguesn28@gmail.com">E-mail</a>
 </p>
